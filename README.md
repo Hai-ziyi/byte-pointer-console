@@ -14,4 +14,4 @@ Then open <http://localhost:8000>.
 
 ## Publish with GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` publishes the contents of the repository whenever a commit is pushed to `main`. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. The live URL will be `https://<owner>.github.io/byte-pointer-console/`.
+In the repository settings, open **Pages → Build and deployment**, select **Deploy from a branch**, choose `main` and `/(root)`, then save. GitHub Pages will publish the static site directly from the repository. The live URL is `https://<owner>.github.io/byte-pointer-console/`.
